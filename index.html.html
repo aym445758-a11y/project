@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم فرايز اتشكن - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="logo.png" alt="شعار فرايز اتشكن" class="logo-img">
+                <span>فرايز اتشكن</span>
+            </div>
+            
+            <div class="header-controls">
+                <div class="language-selection">
+                    <select id="language-select">
+                        <option value="ar">العربية</option>
+                        <option value="en">English</option>
+                    </select>
+                    
+                    <select id="country-select">
+                        <option value="EG">مصر</option>
+                        <option value="SA">السعودية</option>
+                        <option value="AE">الإمارات</option>
+                    </select>
+                </div>
+                
+                <div class="user-actions">
+                    <a href="login.html" id="login-link" class="user-btn">
+                        <i class="fas fa-user"></i> تسجيل الدخول
+                    </a>
+                    <a href="cart.html" id="cart-link" class="user-btn cart-btn">
+                        <i class="fas fa-shopping-cart"></i> 
+                        <span id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <nav>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="navbar" id="navbar">
+                <li><a href="index.html" class="nav-link active">الرئيسية</a></li>
+                <li><a href="menu.html" class="nav-link">قائمتنا</a></li>
+                <li><a href="products.html" class="nav-link">منتجتنا</a></li>
+                <li><a href="offers.html" class="nav-link">العروض</a></li>
+                <li><a href="reviews.html" class="nav-link">آراء العملاء</a></li>
+                <li><a href="about.html" class="nav-link">عنا</a></li>
+                <li><a href="contact.html" class="nav-link">التواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>مرحبًا في فرايز اتشكن</h1>
+                <p>استمتع بأشهى الوجبات السريعة بجودة عالية وأسعار مناسبة</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary">اطلب الآن</a>
+                    <a href="offers.html" class="btn btn-secondary">عروض اليوم</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="hero-image.jpg" alt="وجبات فرايز اتشكن">
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>توصيل سريع</h3>
+                <p>توصيل خلال 30 دقيقة أو أقل</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-utensils"></i>
+                <h3>وجبات طازجة</h3>
+                <p>مكونات طازجة وجودة عالية</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-tags"></i>
+                <h3>عروض دائمة</h3>
+                <p>خصومات وعروض خاصة كل يوم</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-headset"></i>
+                <h3>دعم فوري</h3>
+                <p>خدمة عملاء متاحة 24/7</p>
+            </div>
+        </section>
+
+        <section class="popular-items">
+            <h2>الوجبات الأكثر طلبًا</h2>
+            <div class="items-grid" id="popular-items">
+                <!-- سيتم ملؤها بالجافاسكريبت -->
+            </div>
+        </section>
+
+        <section class="special-offer">
+            <div class="offer-content">
+                <h2>عرض خاص اليوم!</h2>
+                <p>احصل على خصم 20% على أول طلب لك</p>
+                <div class="countdown" id="countdown">
+                    <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
+                </div>
+                <button class="btn btn-primary" id="use-offer">استخدم العرض</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>فرايز اتشكن</h3>
+                <p>أفضل مطعم للوجبات السريعة في المنطقة، نقدم أشهى الأطباق بأعلى جودة.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="menu.html">قائمتنا</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="about.html">عن المطعم</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>معلومات التواصل</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> شارع المدينة المنورة، الرياض</li>
+                    <li><i class="fas fa-phone"></i> 0123456789</li>
+                    <li><i class="fas fa-envelope"></i> info@frieschicken.com</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>اشترك في نشرتنا</h3>
+                <p>احصل على آخر العروض والتخفيضات</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <button type="submit">اشتراك</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 جميع الحقوق محفوظة لمطعم فرايز اتشكن</p>
+        </div>
+    </footer>
+
+    <!-- نموذج تسجيل الدخول المنبثق -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>تسجيل الدخول</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">البريد الإلكتروني</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">كلمة المرور</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">تسجيل الدخول</button>
+                <p>ليس لديك حساب؟ <a href="register.html">سجل الآن</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- سلة التسوق المنبثقة -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>سلة التسوق</h3>
+            <span class="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- سيتم ملؤها بالجافاسكريبت -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>المجموع:</span>
+                <span id="cart-total-price">0.00 ر.س</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn">إتمام الطلب</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
